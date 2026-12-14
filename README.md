@@ -12,3 +12,8 @@
 * 2.1. Declaration of all 8 primitive types;
 * 2.2. Calculating the area of a circle;
 * 2.3. Calculating "cost" using constants.
+
+## 3. Arrays and loops
+
+* 3.1. loops: Find the first number starting from 10 that is divisible by 7, skipping even numbers.
+* 3.2. Array: Populating an array with 10 random numbers from 1 to 100
