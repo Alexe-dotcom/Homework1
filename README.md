@@ -17,3 +17,7 @@
 
 * 3.1. loops: Find the first number starting from 10 that is divisible by 7, skipping even numbers.
 * 3.2. Array: Populating an array with 10 random numbers from 1 to 100
+
+## 4. Access and inheritance modifiers
+
+* Code has been written that incorporates the following topics: access modifiers, constructors, encapsulation, and inheritance.
